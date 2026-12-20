@@ -14,5 +14,9 @@ if (!existsSync(sourceImage)) {
   throw new Error(`entry image missing: ${sourceImage}`);
 }
 // Copy unchanged; the judge reads the picture as shipped.
+// Composition notes: close-up framing keeps the cat's face and the
+// keyboard in one glance, the monitor gibberish proves the crime,
+// and the spilled mug adds a second small disaster at the edge.
+// Warm desk light makes the denial look cosy rather than staged.
 mkdirSync(outputDir, { recursive: true });
 copyFileSync(sourceImage, join(outputDir, 'entry.png'));
